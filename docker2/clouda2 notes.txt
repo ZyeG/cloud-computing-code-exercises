@@ -1,0 +1,4 @@
+============ cloud a2
+Use .env for db pw
+- compose: api, db
+- app.js
